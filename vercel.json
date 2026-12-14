@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "experimentalServices": {
+    "web": {
+      "runtime": "container",
+      "dockerfile": "Dockerfile.vercel",
+      "routePrefix": "/",
+      "port": 80
+    }
+  }
+}
